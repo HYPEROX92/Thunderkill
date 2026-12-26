@@ -1,0 +1,5 @@
+name: Thunder
+version: 1.0
+main: me.thunder.ThunderPlugin
+api-version: '26.3'
+softdepend: [Duels]
